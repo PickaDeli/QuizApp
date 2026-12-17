@@ -1,5 +1,7 @@
 <h1>SugarHoof Quiz App</h1>
 
+**Try the game!:** https://pickadeli.github.io/QuizApp/
+
 Sugar Hoof is a playfull quiz application that offers 5 different question categorys.
 
 <h2>Description</h2>
