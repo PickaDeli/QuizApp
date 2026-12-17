@@ -113,7 +113,7 @@ export class QuestionService {
   }
 
 
-  // Loads up the next wuestion and resets selected answer
+  // Loads up the next question and resets selected answer
   nextQuestion(): void {
     if (this.currentQuestionIndex < this.questions.length - 1) {
       this.currentQuestionIndex++;
