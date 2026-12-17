@@ -1,10 +1,12 @@
 import { Component, HostListener } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-dropdown',
+  imports: [RouterLink],
   standalone: true, // Jos käytät standalone-komponenttia
   templateUrl: './dropdown.component.html',
-  styleUrls: ['./dropdown.component.css']
+  styleUrls: ['./dropdown.component.css'],
 })
 export class DropdownComponent {
   isDropdownOpen = false;

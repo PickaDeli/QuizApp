@@ -1,6 +1,11 @@
 <div class="dropdown is-left" [class.is-active]="isDropdownOpen">
   <div class="dropdown-trigger">
-    <button class="button-menu" aria-haspopup="true" aria-controls="dropdown-menu" (click)="toggleDropdown($event)">
+    <button
+      class="button-menu"
+      aria-haspopup="true"
+      aria-controls="dropdown-menu"
+      (click)="toggleDropdown($event)"
+    >
       <span>
         <p>Menu</p>
       </span>
@@ -11,14 +16,14 @@
   </div>
   <div class="dropdown-menu" id="dropdown-menu" role="menu">
     <div class="dropdown-content">
-      <a href="/frontPage" class="dropdown-item">
-        <p> Front Page </p>
+      <a routerLink="/frontPage" class="dropdown-item">
+        <p>Front Page</p>
       </a>
-      <a href="/topics" class="dropdown-item">
-        <p>Choose Topic </p>
+      <a routerLink="/topics" class="dropdown-item">
+        <p>Choose Topic</p>
       </a>
-      <a href="/finalPage" class="dropdown-item">
-        <p>Score Board </p>
+      <a routerLink="/finalPage" class="dropdown-item">
+        <p>Score Board</p>
       </a>
     </div>
   </div>
